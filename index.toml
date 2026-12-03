@@ -2413,6 +2413,10 @@ file = "mods/domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar"
 hash = "3a5e8495da3acb3b331393d5131cef03068ee5df2164828e9c22a472f071455f"
 
 [[files]]
+file = "mods/dynamiclights-1.20.1.3.jar"
+hash = "ca71e97a0fe2d9ac760cdb326426c7af1fa1e161562290fab50b1993785af6d7"
+
+[[files]]
 file = "mods/eat_an_omelette-merged-1.20.1-1.5.0.jar"
 hash = "6542eeb0f08c0d69f5df1709b46f98a78f91a3a7b8cb89b7717a0753f80252fc"
 
