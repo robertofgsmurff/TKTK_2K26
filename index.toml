@@ -137,6 +137,10 @@ file = "mods/SereneSeasons-forge-1.20.1-9.1.0.3.jar"
 hash = "650c35858d335d45adea5445ffaed25ccd433f5cbfe4936ac2694b250177b674"
 
 [[files]]
+file = "mods/Simple-Uncrafting-Table-Mod-Forge-1.20.4.jar"
+hash = "0b83800a8784cc54f655f34d1630c8e4dc6865d41f08b36dd2a7f3b3c68268b1"
+
+[[files]]
 file = "mods/SimpleCoreLib-1.20.1-6.0.1.2.jar"
 hash = "20782de059615c0acd84c65f46fe70e8de0b6861a96cd2a1b443005828eaf6d0"
 
