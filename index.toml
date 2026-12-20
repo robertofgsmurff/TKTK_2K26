@@ -149,8 +149,8 @@ file = "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar"
 hash = "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
 
 [[files]]
-file = "mods/UncraftingTable-forge-1.5.6.jar"
-hash = "0b83800a8784cc54f655f34d1630c8e4dc6865d41f08b36dd2a7f3b3c68268b1"
+file = "mods/UncraftingTable-forge-1.5.4.jar"
+hash = "2cfc044570a658de33f7f8cecb9f5000e561e2f82a21dbc18faeb8f3a989e2c8"
 
 [[files]]
 file = "mods/Wildvine(1.0.3).jar"
