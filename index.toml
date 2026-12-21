@@ -2501,6 +2501,10 @@ file = "mods/libIPN-forge-1.20-4.0.2.jar"
 hash = "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
 
 [[files]]
+file = "mods/lodestone-1.20.1-1.6.4.1.jar"
+hash = "e9f8b7bc70ba99d97005f2acee2061b149785fbae3c1e37db08c79197bcc7c2d"
+
+[[files]]
 file = "mods/macawsroofsbop-1.20-1.1.jar"
 hash = "753da6acdc38224e19b47820bd79d771f2e980db9b584dd4eaaf3bdc2f753a0b"
 
